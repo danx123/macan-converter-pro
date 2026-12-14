@@ -4,6 +4,11 @@
 ![Rust](https://img.shields.io/badge/native%20engine-Rust-orange?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
+<img width="1365" height="734" alt="Screenshot 2026-12-14 223359" src="https://github.com/user-attachments/assets/7ca20edf-2636-418c-af87-2e460a440f66" />
+<img width="1365" height="732" alt="Screenshot 2026-12-14 223410" src="https://github.com/user-attachments/assets/3aea7571-4dff-409c-bf9d-2531c3d64881" />
+
+
+
 Macan Converter Pro is a multi-conversion application for files, images, audio, and video.
 Fast, modern, and easy to use.
 
