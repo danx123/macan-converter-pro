@@ -4,7 +4,7 @@
 ![Rust](https://img.shields.io/badge/native%20engine-Rust-orange?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-<img width="1365" height="733" alt="Screenshot 2026-12-16 163950" src="https://github.com/user-attachments/assets/e1c1019b-f74f-41b8-a45e-83e9bded8894" />
+<img width="1365" height="734" alt="image" src="https://github.com/user-attachments/assets/1239f56a-0ad1-4485-8a25-b41bf0c1cd27" />
 <img width="1364" height="732" alt="Screenshot 2026-12-16 163959" src="https://github.com/user-attachments/assets/7bbc3620-9a94-4fde-ab6f-454275f8457d" />
 
 
